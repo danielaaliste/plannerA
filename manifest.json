@@ -1,0 +1,9 @@
+{
+  "name": "Planner PWA",
+  "short_name": "Planner",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "description": "Planner PWA listo para instalar.",
+  "icons": []
+}
